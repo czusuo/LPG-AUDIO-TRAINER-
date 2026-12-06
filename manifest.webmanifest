@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "LPG Audio Lab 3.3 — Hybrid PRO",
+  "short_name": "LPG Audio Lab",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10151c",
+  "theme_color": "#10151c",
+  "icons": [
+    {
+      "src": "./logo.webp",
+      "sizes": "1000x1000",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
